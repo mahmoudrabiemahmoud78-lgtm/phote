@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="div-one">
+            <img  class="img" id="img" src="" alt="pizze">
+            <canvas class="img" id="canvas"></canvas>
+            <label id="updata" for="input">updata
+            </label>
+            <input type="file" name="" id="input">
+
+        </div>
+        <div id="div-two">
+            <h1>control</h1>
+            <label class="label" for="saturate ">saturate</label>
+            <input class="input" type="range" name="" id="saturate" value="100">
+            <br>
+            <label class="label" for="contrast">contrast</label>
+            <input class="input" type="range" name="" id="contrast" value="100"> 
+            <br>
+            <label class="label" for="brightness">brightness</label>
+            <input class="input" type="range" name="" id="brightness" value="100">
+            <br>
+            <label class="label" for="sepia">sepia</label>
+            <input class="input" type="range" name="" id="sepia" value="10">
+            <br>
+            <label class="label" for="grayscale">grayscale</label>
+            <input class="input" type="range" name="" id="grayscale" value="10">
+            <br>
+            <label class="label" for="blur">blur</label>
+            <input class="input" type="range" name="" id="blur" value="10">
+            <br>
+            <label class="label" for="hue_rotate">hue-rotate</label>
+            <input class="input" type="range" name="" id="hue_rotate" value="10">
+            <div id="d">
+                <a  id="download" download="offer3.png"  onclick="dwnload()" >download</a>
+                <button onclick="removedata()" id="clean">clean</button>
+            </div>    
+       
+    </header>
+
+
+    <script  src="index.js"></script>
+</body>
+</html>

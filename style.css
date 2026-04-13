@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(70, 69, 69);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+header{
+    /* background-color: red; */
+    color:white;
+    /* width: fit-content; */
+    display: flex;
+    height: fit-content;
+    justify-content: center;
+    padding: 10px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.img{
+    width: 300px;
+    border-radius: 4px;
+    /* display: none; */
+
+}
+#div-one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* background-color: aliceblue; */
+    background-color: rgb(58, 58, 58);
+    width: 500px;
+    padding: 10px;
+    height: 585px;
+
+}
+#div-two{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(55, 54, 54);
+    width: fit-content;
+
+
+}
+.input{
+    width: 300px;
+    direction: rtl;
+    height: fit-content;
+}
+.label{
+   
+   direction: ltr;
+   font-size: x-large;
+   position: relative;
+   right: 100px;
+
+}
+#updata{
+    /* background-color: rgb(16, 13, 13); */
+    width: 150px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: x-large;
+    border: white 3px dashed;
+    padding-bottom: 4px;
+    margin-top: 20px;
+}
+#input{
+    display: none;
+}
+#d{
+    
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin: 10px 0;
+    button{
+        border-radius: 10px;
+        outline: none;
+        border: none;
+        width: 90px;
+        font-size: large;
+        height: 40px;
+        background-color: green;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       
+
+    }
+}
+ a{
+            text-decoration: none;
+            color: black;
+            text-align: center;
+             border-radius: 10px;
+             /* margin-top: 5px; */
+             padding: 6px;
+        outline: none;
+        border: none;
+        width: 90px;
+        font-size: large;
+        height: 40px;
+        background-color: green;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+@media screen and  (max-width:900px) {
+   #div-one{
+    width: 320px;
+   }
+    
+}
